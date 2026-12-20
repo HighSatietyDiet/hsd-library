@@ -1,0 +1,3068 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-20",
+  "recipes": [
+    {
+      "id": "spiced-porridge-blueberries",
+      "title": "Spiced porridge with blueberries",
+      "meal": "Breakfasts",
+      "tags": [
+        "Vegetarian"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/spiced-porridge-blueberries.jpg",
+      "servingsText": "1 serving",
+      "servingG": 340,
+      "perServing": {
+        "kcal": 340,
+        "proteinG": 13.4,
+        "fibreG": 8.2
+      },
+      "metrics": {
+        "density": 1.0,
+        "proteinPct": 16,
+        "fibrePer100g": 2.41,
+        "fibrePer100kcal": 2.41
+      },
+      "intro": "With an energy density of 1 calorie per gram, this recipe just qualifies as a HighSatiety Diet breakfast. Porridge oats are a good source of beta-glucans, a fibre linked to reduced hunger, and ginger may also affect satiety.\n\nYou can increase the creaminess and protein of this porridge further by adding high-protein, low-fat Greek yoghurt. A 50 g dollop will increase the protein energy percentage to 20% while maintaining this recipe’s low energy density.\n\nVegans can replace honey with an equivalent amount of maple syrup or remove this ingredient entirely.",
+      "ingredients": [
+        {
+          "name": "Oats",
+          "amount": "60 g"
+        },
+        {
+          "name": "Soya milk (unsweetened)",
+          "amount": "250 ml"
+        },
+        {
+          "name": "Blueberries",
+          "amount": "50 g"
+        },
+        {
+          "name": "Honey",
+          "amount": "5 g"
+        },
+        {
+          "name": "Cinnamon (ground)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Ginger (ground)",
+          "amount": "0.5 tsp"
+        }
+      ],
+      "method": [
+        "Add the oats and milk to a saucepan and mix in the cinnamon and ginger.",
+        "Cook over medium heat for about 5 minutes, stirring throughout to keep the porridge from sticking.",
+        "Remove from the heat before the porridge becomes gooey, then transfer to a bowl, stir in the honey and top with berries."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "340",
+          "rni": "14% / 17%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "9.2",
+          "rni": "9% / 12%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.4",
+          "rni": "5% / 6%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "2.8",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "4.8",
+          "rni": "27% / 34%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "53.5",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "9.4",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "13.4",
+          "rni": "24% / 30%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "8.2",
+          "rni": "27% / 27%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "<0.1",
+          "rni": "<1% / 1%"
+        }
+      ]
+    },
+    {
+      "id": "salmon-broccoli-quiche",
+      "title": "Salmon and broccoli quiche",
+      "meal": "Lunches",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/salmon-broccoli-quiche.jpg",
+      "servingsText": "4 large portions",
+      "servingG": 200,
+      "perServing": {
+        "kcal": 270,
+        "proteinG": 22.5,
+        "fibreG": 4.0
+      },
+      "metrics": {
+        "density": 1.34,
+        "proteinPct": 33,
+        "fibrePer100g": 2.0,
+        "fibrePer100kcal": 1.48
+      },
+      "intro": "It’s difficult to buy a quiche that meets the HighSatiety Diet criteria, partly because the pastry crust is high in calories. This recipe uses a low-calorie potato crust to keep calories and energy density down.\n\nThe salmon and broccoli filling is also high in protein and makes a great filling lunch. If you’re feeling extravagant, use smoked or cooked fresh salmon.",
+      "ingredients": [
+        {
+          "name": "Baking potatoes",
+          "amount": "400 g"
+        },
+        {
+          "name": "Cottage cheese",
+          "amount": "200 g"
+        },
+        {
+          "name": "Pink salmon (tinned)",
+          "amount": "150 g"
+        },
+        {
+          "name": "Broccoli",
+          "amount": "125 g"
+        },
+        {
+          "name": "Wholemeal flour",
+          "amount": "25 g"
+        },
+        {
+          "name": "Spring onions",
+          "amount": "25 g"
+        },
+        {
+          "name": "Eggs (large)",
+          "amount": "3"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Pierce the potatoes and microwave them for about 5 minutes, until soft.",
+        "Once cooled, scoop the flesh out from the skin and mix it with the flour in a bowl. Knead this mixture until it has a dough-like texture.",
+        "Spray a quiche dish with a little oil, then press the “dough” evenly into the base and sides, ensuring it’s uniform in depth and hole-free. Bake in a preheated oven at 180 °C for about 30 minutes, until the quiche base has set.",
+        "Boil the broccoli florets in lightly salted water until tender, then drain.",
+        "Mix the broccoli, salmon and most of the chopped spring onions, then spread evenly over the cooked base.",
+        "Blitz the cottage cheese and eggs in a blender, then pour the mixture over the quiche filling and sprinkle the remaining spring onions on top. Bake at 180 °C for about 30 minutes, until fully cooked through.",
+        "Let the quiche cool to room temperature, then refrigerate before serving."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "270",
+          "rni": "11% / 14%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "8.9",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "3.1",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "3.0",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.4",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "26.7",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "3.3",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "22.5",
+          "rni": "41% / 50%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "4.0",
+          "rni": "13% / 13%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.9",
+          "rni": "15% / 15%"
+        }
+      ]
+    },
+    {
+      "id": "roasted-squash-leek-soup",
+      "title": "Roasted squash and leek soup",
+      "meal": "Lunches",
+      "tags": [
+        "Vegetarian"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/roasted-squash-leek-soup.jpg",
+      "servingsText": "3 servings",
+      "servingG": 315,
+      "perServing": {
+        "kcal": 139,
+        "proteinG": 4.6,
+        "fibreG": 5.4
+      },
+      "metrics": {
+        "density": 0.44,
+        "proteinPct": 13,
+        "fibrePer100g": 1.71,
+        "fibrePer100kcal": 3.88
+      },
+      "intro": "A 315 g serving of this nutritious, filling soup has fewer calories than a regular packet of crisps, provides over 5 g of fibre, and counts as 3 of your 5 daily fruit and vegetable portions!\n\nIt’s a great option as a highly filling lunch or as an entrée to a main meal. Vegans can replace the butter and Greek yoghurt with their preferred non-dairy substitute.",
+      "ingredients": [
+        {
+          "name": "Butternut squash (raw)",
+          "amount": "625 g"
+        },
+        {
+          "name": "Leek",
+          "amount": "200 g"
+        },
+        {
+          "name": "Greek yoghurt",
+          "amount": "25 g"
+        },
+        {
+          "name": "Vegetable stock",
+          "amount": "600 ml"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Butter",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Peel the butternut squash, cut it open and deseed it before slicing. Wash the leek and cut it lengthwise in half.",
+        "Place the leek and squash slices on a foil-lined baking tray, lightly sprayed with oil. Bake in a preheated oven at 180 °C for about 40 minutes, flipping the vegetables after 20 minutes.",
+        "Heat the butter in a large saucepan and add the chopped garlic. Fry off for a few minutes, then add the roasted squash, leeks and vegetable stock. Season with salt and black pepper, then simmer for about 20 minutes, until the squash has softened.",
+        "Use a blender or hand blender to blend the soup to your preferred consistency, then swirl in some Greek yoghurt and serve."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "139",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "3.9",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "2.2",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "1.0",
+          "rni": "4% / 6%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.3",
+          "rni": "2% / 3%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "21.0",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "12.3",
+          "rni": "11% / 14%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "4.6",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "5.4",
+          "rni": "21% / 21%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.9",
+          "rni": "32% / 32%"
+        }
+      ]
+    },
+    {
+      "id": "ratatouille",
+      "title": "Ratatouille",
+      "meal": "Dinners",
+      "tags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/ratatouille.jpg",
+      "servingsText": "4 servings",
+      "servingG": 200,
+      "perServing": {
+        "kcal": 97,
+        "proteinG": 2.9,
+        "fibreG": 4.3
+      },
+      "metrics": {
+        "density": 0.48,
+        "proteinPct": 12,
+        "fibrePer100g": 2.15,
+        "fibrePer100kcal": 4.43
+      },
+      "intro": "The purist might arrange the vegetables in neat lines in this classic French dish; however, it’s simpler to mix them in an ovenproof pot. It still tastes just as great!\n\nIt also provides 3 of your 5 daily fruit and vegetable portions, and it is very low in energy density and high in fibre.\n\nSo, whether you eat it as a side dish or a main meal, it should keep hunger at bay for relatively few calories.",
+      "ingredients": [
+        {
+          "name": "Butternut squash",
+          "amount": "125 g"
+        },
+        {
+          "name": "Aubergine",
+          "amount": "125 g"
+        },
+        {
+          "name": "Courgette",
+          "amount": "125 g"
+        },
+        {
+          "name": "Red pepper",
+          "amount": "125 g"
+        },
+        {
+          "name": "Yellow pepper",
+          "amount": "125 g"
+        },
+        {
+          "name": "Onion",
+          "amount": "75 g"
+        },
+        {
+          "name": "Passata",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Water",
+          "amount": "100 ml"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "3"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Thyme (dried)",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Basil (dried)",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Black pepper",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "0.5 tsp"
+        }
+      ],
+      "method": [
+        "Chop the onions and garlic, peel the squash, then thinly slice all the vegetables.",
+        "Put all the ingredients in a large ovenproof bowl or pot, along with the oil, herbs and a good sprinkle of salt and pepper. Pour in the water and passata, then mix well.",
+        "Place the bowl in a preheated oven at 180 °C. Every 10 minutes, remove the bowl and stir to ensure the vegetables cook evenly.",
+        "Cook for around 40 minutes, until the vegetables are tender and roasted."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "97",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "4.0",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "0.6",
+          "rni": "3% / 3%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "2.5",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.4",
+          "rni": "2% / 3%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "12.0",
+          "rni": "4% / 4%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "8.8",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "2.9",
+          "rni": "5% / 6%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "4.3",
+          "rni": "14% / 14%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.6",
+          "rni": "27% / 27%"
+        }
+      ]
+    },
+    {
+      "id": "light-liver-pate-sourdough-toast",
+      "title": "Light liver pâté on sourdough toast",
+      "meal": "Snacks",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/light-liver-pate-sourdough-toast.jpg",
+      "servingsText": "10 servings",
+      "servingG": 65,
+      "perServing": {
+        "kcal": 140,
+        "proteinG": 9.1,
+        "fibreG": 1.7
+      },
+      "metrics": {
+        "density": 2.15,
+        "proteinPct": 26,
+        "fibrePer100g": 2.62,
+        "fibrePer100kcal": 1.21
+      },
+      "intro": "Pâté usually has an energy density of between 3 and 4 calories per gram, and when it is added to toasted bread, it does not qualify as a HighSatiety Diet meal. Purchased pâté products also generally include added sugars, preservatives and flavourings and are considered ultra-processed foods.\n\nOur quick and easy-to-make, all-natural pâté is high in protein and has an energy density of a little above 2 calories per gram when 30 g is served with 40 g of toasted sourdough (35 g toasted weight).",
+      "ingredients": [
+        {
+          "name": "Sourdough bread",
+          "amount": "400 g"
+        },
+        {
+          "name": "Chicken liver",
+          "amount": "300 g"
+        },
+        {
+          "name": "Onion",
+          "amount": "75 g"
+        },
+        {
+          "name": "Crème fraîche (half-fat)",
+          "amount": "30 g"
+        },
+        {
+          "name": "Pesto",
+          "amount": "20 g"
+        },
+        {
+          "name": "Butter",
+          "amount": "5 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Thyme (dried)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Melt the butter in a large saucepan over medium heat, add the chopped garlic and onion, and fry for a few minutes.",
+        "Slice the liver and add it to the pan with 1 teaspoon of thyme and a pinch of salt. Fry for around 5 minutes, stirring regularly, until the liver is no longer pink but not overcooked and tough.",
+        "Tip the contents into a sieve to drain off any liquid, then let cool for a few minutes. Transfer to a blender and add the crème fraîche, pesto and a pinch of salt. Blitz until you have your preferred pâté texture. Taste and add more salt if needed.",
+        "Allow the pâté to cool to room temperature, then refrigerate for a few hours.",
+        "Toast a 40 g slice of sourdough bread and spread 30 g of pâté over it. The recipe makes 300 g of pâté, or 10 portions of 30 g."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "140",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "3.2",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.1",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "0.7",
+          "rni": "2% / 2%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.5",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "18.2",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "1.3",
+          "rni": "1% / 1%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "9.1",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "1.7",
+          "rni": "6% / 6%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.5",
+          "rni": "8% / 8%"
+        }
+      ]
+    },
+    {
+      "id": "lamb-halloumi-stuffed-peppers",
+      "title": "Lamb and halloumi stuffed roasted peppers",
+      "meal": "Dinners",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/lamb-halloumi-stuffed-peppers.jpg",
+      "servingsText": "4 servings",
+      "servingG": 250,
+      "perServing": {
+        "kcal": 315,
+        "proteinG": 31.0,
+        "fibreG": 5.0
+      },
+      "metrics": {
+        "density": 1.25,
+        "proteinPct": 39,
+        "fibrePer100g": 2.0,
+        "fibrePer100kcal": 1.58
+      },
+      "intro": "This dish provides a large proportion of the recommended daily protein intake but is also relatively low in energy density. As a result, it makes a very filling yet nutritious lunch or snack.\n\nYou can use lean minced beef instead of lamb, and vegetarians can use a plant-based mince substitute.",
+      "ingredients": [
+        {
+          "name": "Red peppers",
+          "amount": "750 g"
+        },
+        {
+          "name": "Lean minced lamb",
+          "amount": "450 g"
+        },
+        {
+          "name": "Halloumi",
+          "amount": "100 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "70 g"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Worcestershire sauce",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Thyme (dried)",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Salt",
+          "amount": "0.5 tsp"
+        }
+      ],
+      "method": [
+        "Wash the peppers, cut them in half lengthwise and remove all the inner contents and seeds. Lightly spray a greaseproof paper-lined baking tray with oil, then place the peppers on top, cut-side up. Put the tray in an oven preheated to 200 °C for 20 minutes, turning the peppers over after 10 minutes.",
+        "Chop the garlic, thinly slice the onion and cut the halloumi into thin strips.",
+        "In a frying pan over medium heat, add two tablespoons of Worcestershire sauce, the garlic, onions, mince and salt. Cook for about 5 minutes, until the mince browns and the onions begin to soften. Stir in the tomato paste and thyme and fry on low heat for another 5 to 10 minutes, stirring regularly.",
+        "Remove the peppers from the oven and let them cool for a few minutes. Tip out any excess liquid, then layer in a spoonful of the mince mixture, followed by slices of halloumi. Repeat until the pepper is fully stuffed for each of the four peppers.",
+        "Return the tray to the oven for another 20 minutes, until the peppers are slightly charred and the cheese has started to melt. Serve hot."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "315",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "15.6",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "8.2",
+          "rni": "26% / 34%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "5.1",
+          "rni": "14% / 18%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.1",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "13.5",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "12.1",
+          "rni": "11% / 13%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "31.0",
+          "rni": "56% / 69%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "5.0",
+          "rni": "17% / 17%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "2.0",
+          "rni": "33% / 33%"
+        }
+      ]
+    },
+    {
+      "id": "fish-prawn-jackets",
+      "title": "Fish and prawn jackets",
+      "meal": "Dinners",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/fish-prawn-jackets.jpg",
+      "servingsText": "2 servings",
+      "servingG": 330,
+      "perServing": {
+        "kcal": 399,
+        "proteinG": 25.3,
+        "fibreG": 6.5
+      },
+      "metrics": {
+        "density": 1.21,
+        "proteinPct": 25,
+        "fibrePer100g": 1.97,
+        "fibrePer100kcal": 1.63
+      },
+      "intro": "Potatoes are highly satiating and low in energy density, and a portion of these tasty, filling fish-and-prawn jackets also provides around 50% of the recommended daily protein intake.",
+      "ingredients": [
+        {
+          "name": "Baking potatoes",
+          "amount": "600 g"
+        },
+        {
+          "name": "Milk (semi-skimmed)",
+          "amount": "150 ml"
+        },
+        {
+          "name": "Fish pie mix",
+          "amount": "100 g"
+        },
+        {
+          "name": "Prawns",
+          "amount": "50 g"
+        },
+        {
+          "name": "Cheddar cheese (half-fat)",
+          "amount": "20 g"
+        },
+        {
+          "name": "Parsley (fresh)",
+          "amount": "5 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Mustard",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Scrub two large baking potatoes and pierce each several times with a fork. Spray each potato with 5 sprays of oil and sprinkle with salt.",
+        "Bake the potatoes on a greaseproof paper-lined baking tray in an oven preheated to 180 °C for 50 to 60 minutes, until fully cooked.",
+        "Heat 150 ml of milk in a saucepan and add the finely chopped garlic, mustard and a generous sprinkle of black pepper. Simmer for a few minutes, then add the fish and prawns and cook until just done. Transfer the fish and prawns to a bowl with a slotted spoon, retaining the sauce.",
+        "Remove the cooked potatoes from the oven and cool. Cut them in half and carefully scoop out most of the flesh, leaving enough skin to hold their shape. Put the flesh in a bowl and add enough milky sauce to mash the potato without making it too mushy.",
+        "Flake in the fish, add the prawns and parsley and mix well. Spoon this mixture back into the jacket shells and top with grated cheese.",
+        "Return the potatoes to the oven for 20 minutes, until the cheese melts and becomes golden brown."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "399",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "5.2",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "2.2",
+          "rni": "7% / 10%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "1.2",
+          "rni": "15% / 19%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.3",
+          "rni": "2% / 2%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "63.5",
+          "rni": "19% / 24%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "6.6",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "25.3",
+          "rni": "46% / 56%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "6.5",
+          "rni": "22% / 22%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.0",
+          "rni": "17% / 17%"
+        }
+      ]
+    },
+    {
+      "id": "shakshuka",
+      "title": "Shakshuka",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/shakshuka.jpg",
+      "servingsText": "2 servings",
+      "servingG": 335,
+      "perServing": {
+        "kcal": 291,
+        "proteinG": 16.6,
+        "fibreG": 5.7
+      },
+      "metrics": {
+        "density": 0.86,
+        "proteinPct": 23,
+        "fibrePer100g": 1.7,
+        "fibrePer100kcal": 1.96
+      },
+      "intro": "This dish of poached eggs in a spicy tomato sauce is popular across North Africa and the Middle East, especially for breakfast.\n\nHowever, you can also eat it for lunch or dinner, and because it’s low in energy density and relatively high in protein, it will fill you up for relatively few calories. Vegan or vegetarian cheese can be substituted for the feta.",
+      "ingredients": [
+        {
+          "name": "Tomatoes (tinned)",
+          "amount": "400 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "125 g"
+        },
+        {
+          "name": "Red pepper",
+          "amount": "75 g"
+        },
+        {
+          "name": "Feta cheese",
+          "amount": "25 g"
+        },
+        {
+          "name": "Eggs (medium)",
+          "amount": "3"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Tomato purée",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Parsley (dried)",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Coriander (dried)",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Paprika",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Cumin (ground)",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Chilli (ground)",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Heat the oil in a large frying pan, then add the chopped onion, red pepper and garlic. Cook for about 10 minutes over low heat, until the onions begin to caramelise.",
+        "Add a tin of chopped tomatoes, two tablespoons of tomato purée, and the herbs, spices and a pinch of salt. Stir well, then simmer gently for about 15 minutes.",
+        "Crumble in about two-thirds of the feta and stir it into the sauce. Using a spoon, make three egg-sized nests in the sauce and carefully crack an egg into each.",
+        "Crumble the remaining feta over the top, cover the pan and cook for about 10 minutes, or until the eggs are fully cooked. Top with a sprinkle of coriander and parsley."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "291",
+          "rni": "12% / 15%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "17.3",
+          "rni": "18% / 22%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "4.8",
+          "rni": "15% / 20%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "8.4",
+          "rni": "23% / 29%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "2.1",
+          "rni": "12% / 15%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "18.1",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "15.7",
+          "rni": "14% / 17%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "16.6",
+          "rni": "30% / 37%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "5.7",
+          "rni": "19% / 19%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.0",
+          "rni": "16% / 16%"
+        }
+      ]
+    },
+    {
+      "id": "feta-tomato-portobello-mushrooms",
+      "title": "Feta and tomato portobello mushrooms",
+      "meal": "Lunches",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/feta-tomato-portobello-mushrooms.jpg",
+      "servingsText": "2 servings",
+      "servingG": 180,
+      "perServing": {
+        "kcal": 173,
+        "proteinG": 9.2,
+        "fibreG": 2.1
+      },
+      "metrics": {
+        "density": 0.96,
+        "proteinPct": 21,
+        "fibrePer100g": 1.17,
+        "fibrePer100kcal": 1.21
+      },
+      "intro": "This recipe lets you play around with the filling to suit your taste; however, because most cheeses are energy-dense, use them in moderation or balance them with other low-energy-density ingredients.\n\nThis feta, tomato and pesto version is low in energy density, with 21% of its energy derived from protein. It tastes great and makes a filling lunch or snack.",
+      "ingredients": [
+        {
+          "name": "Portobello mushrooms",
+          "amount": "300 g"
+        },
+        {
+          "name": "Feta cheese",
+          "amount": "80 g"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "amount": "100 g"
+        },
+        {
+          "name": "Pesto",
+          "amount": "20 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Parsley (dried)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "You can keep the skin on the mushrooms, but they need to be clean, and you need to remove the stem and gills. You can easily remove the gills with a teaspoon.",
+        "Lightly spray the inside and outside of the mushrooms with oil, then place them on a foil-lined baking tray. Bake in a preheated oven at 170 °C for 15 minutes, until tender.",
+        "Crumble up the feta and add it to a small bowl with the finely chopped garlic, parsley, cherry tomatoes, pesto and a sprinkle of salt and black pepper. Mix the ingredients until well combined.",
+        "After 15 minutes, remove the mushrooms from the oven, drain any excess liquid and divide the filling evenly among the four mushrooms. Return to the oven for 10 more minutes, until the filling turns golden. Season with additional salt and pepper if required."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "173",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "13.5",
+          "rni": "14% / 17%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "6.3",
+          "rni": "20% / 26%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "3.7",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "2.4",
+          "rni": "13% / 17%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "4.0",
+          "rni": "1% / 1%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "3.2",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "9.2",
+          "rni": "17% / 20%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "2.1",
+          "rni": "7% / 7%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.5",
+          "rni": "25% / 25%"
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-mackerel-spaghetti",
+      "title": "Mediterranean mackerel spaghetti",
+      "meal": "Dinners",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/mediterranean-mackerel-spaghetti.jpg",
+      "servingsText": "2 servings",
+      "servingG": 458,
+      "perServing": {
+        "kcal": 420,
+        "proteinG": 24.1,
+        "fibreG": 8.5
+      },
+      "metrics": {
+        "density": 0.91,
+        "proteinPct": 23,
+        "fibrePer100g": 1.86,
+        "fibrePer100kcal": 2.02
+      },
+      "intro": "A portion of this nutritious Mediterranean meal provides around 50% of the daily protein recommendation and is also low in energy density. As lunch or dinner, you can rustle this meal up in as little as 20 minutes.\n\nYou can also use other fish, such as tuna, or even chicken, in place of mackerel, and reduce or drop the chilli entirely if you prefer less heat.",
+      "ingredients": [
+        {
+          "name": "Mackerel (tinned in tomato sauce)",
+          "amount": "240 g"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "amount": "200 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "100 g"
+        },
+        {
+          "name": "Wholewheat spaghetti (raw)",
+          "amount": "75 g"
+        },
+        {
+          "name": "Mushrooms",
+          "amount": "50 g"
+        },
+        {
+          "name": "Pitted olives",
+          "amount": "50 g"
+        },
+        {
+          "name": "Green chilli",
+          "amount": "10 g"
+        },
+        {
+          "name": "Water",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "White wine vinegar",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Parsley (dried)",
+          "amount": "3 tsp"
+        }
+      ],
+      "method": [
+        "Add the spaghetti to a pan of boiling water and cook according to the package instructions.",
+        "Spray the oil into a large saucepan, heat, then add the chopped garlic, sliced onions, chilli and mushrooms. Fry for about 5 minutes, then add the vinegar, water and tomatoes. Cook for another 10 minutes, until the tomatoes begin to break up.",
+        "Cut up the mackerel and stir it into the pan along with the olives and parsley. Reduce the heat to low, add the drained, cooked spaghetti and stir to combine."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "420",
+          "rni": "17% / 21%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "18.6",
+          "rni": "19% / 24%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "4.2",
+          "rni": "14% / 18%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "7.6",
+          "rni": "21% / 26%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "4.9",
+          "rni": "27% / 35%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "37.4",
+          "rni": "11% / 14%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "11.1",
+          "rni": "10% / 12%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "24.1",
+          "rni": "43% / 54%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "8.5",
+          "rni": "28% / 28%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.7",
+          "rni": "28% / 28%"
+        }
+      ]
+    },
+    {
+      "id": "full-english-breakfast",
+      "title": "Full English breakfast",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/full-english-breakfast.jpg",
+      "servingsText": "1 large serving",
+      "servingG": 500,
+      "perServing": {
+        "kcal": 678,
+        "proteinG": 44.1,
+        "fibreG": 13.3
+      },
+      "metrics": {
+        "density": 1.35,
+        "proteinPct": 26,
+        "fibrePer100g": 2.66,
+        "fibrePer100kcal": 1.96
+      },
+      "intro": "Most people probably wouldn’t expect a full English breakfast to fit into a weight-loss regime. However, not only can it be high in protein, but when balanced with fried mushrooms and tomatoes, its energy density isn’t excessive.\n\nThis recipe has kept to the tradition of being a “fry up”, on the basis that it is eaten no more than once a week. If you plan to eat this more regularly, reduce the fat content by grilling the sausage, bacon, mushrooms and tomatoes, and scrambling or poaching the eggs. This will decrease the calorie content by around 130 calories.",
+      "ingredients": [
+        {
+          "name": "Baked beans",
+          "amount": "150 g"
+        },
+        {
+          "name": "Steak tomatoes",
+          "amount": "75 g"
+        },
+        {
+          "name": "Mushrooms",
+          "amount": "50 g"
+        },
+        {
+          "name": "Sausages (low-fat)",
+          "amount": "2"
+        },
+        {
+          "name": "Back bacon",
+          "amount": "1 rasher"
+        },
+        {
+          "name": "Eggs (medium)",
+          "amount": "2"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Wholemeal bread",
+          "amount": "1 slice"
+        }
+      ],
+      "method": [
+        "Heat the oil in a frying pan and cook the sausages and bacon according to their instructions.",
+        "Remove these from the pan and add the two eggs, mushrooms and two halves of the tomato.",
+        "Cook the beans in a small saucepan over low heat and toast the bread. Serve everything together on one plate."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "678",
+          "rni": "27% / 34%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "35.4",
+          "rni": "36% / 45%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "8.9",
+          "rni": "29% / 37%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "18.3",
+          "rni": "51% / 63%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "5.1",
+          "rni": "28% / 36%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "48.7",
+          "rni": "15% / 18%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "14.1",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "44.1",
+          "rni": "79% / 98%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "13.3",
+          "rni": "44% / 44%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "3.9",
+          "rni": "65% / 65%"
+        }
+      ]
+    },
+    {
+      "id": "cheese-mushroom-omelette",
+      "title": "Cheese and mushroom omelette",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/cheese-mushroom-omelette.jpg",
+      "servingsText": "1 serving",
+      "servingG": 285,
+      "perServing": {
+        "kcal": 495,
+        "proteinG": 31.1,
+        "fibreG": 1.7
+      },
+      "metrics": {
+        "density": 1.73,
+        "proteinPct": 25,
+        "fibrePer100g": 0.59,
+        "fibrePer100kcal": 0.34
+      },
+      "intro": "This quick, easy omelette recipe is a great hunger-busting way to start the day by providing more than half of the recommended daily protein intake, plus generous amounts of most vitamins and minerals.\n\nIf you don’t like spicy food, leave out the harissa. Vegan or vegetarian cheese can be substituted for the Cheddar.",
+      "ingredients": [
+        {
+          "name": "Mushrooms",
+          "amount": "50 g"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "amount": "50 g"
+        },
+        {
+          "name": "Cheddar cheese",
+          "amount": "25 g"
+        },
+        {
+          "name": "Spring onions",
+          "amount": "20 g"
+        },
+        {
+          "name": "Eggs (large)",
+          "amount": "3"
+        },
+        {
+          "name": "Garlic clove",
+          "amount": "1"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Parsley (dried)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Harissa paste",
+          "amount": "1 tsp"
+        }
+      ],
+      "method": [
+        "Heat the oil in a small frying pan over medium heat, then add the sliced mushrooms, finely chopped garlic and spring onions. Cook for 5 minutes.",
+        "Beat 3 eggs in a cup and add them to the frying pan. Add the sliced cherry tomatoes to the egg mixture and sprinkle with parsley.",
+        "Once the omelette is cooked, flip it over, add the grated cheese and a teaspoon of harissa paste to one half, and fold it over. Flip the omelette over and cook for another minute, until the cheese melts."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "495",
+          "rni": "20% / 25%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "39.6",
+          "rni": "41% / 51%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "12.1",
+          "rni": "39% / 50%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "18.7",
+          "rni": "52% / 64%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "4.2",
+          "rni": "23% / 30%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "3.8",
+          "rni": "1% / 1%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "3.0",
+          "rni": "3% / 3%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "31.1",
+          "rni": "56% / 69%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "1.7",
+          "rni": "6% / 6%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.3",
+          "rni": "22% / 22%"
+        }
+      ]
+    },
+    {
+      "id": "chia-coconut-pudding",
+      "title": "Chia and coconut pudding",
+      "meal": "Breakfasts",
+      "tags": [
+        "Vegetarian"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/chia-coconut-pudding.jpg",
+      "servingsText": "4 servings",
+      "servingG": 266,
+      "perServing": {
+        "kcal": 202,
+        "proteinG": 7.5,
+        "fibreG": 10.7
+      },
+      "metrics": {
+        "density": 0.76,
+        "proteinPct": 15,
+        "fibrePer100g": 4.02,
+        "fibrePer100kcal": 5.3
+      },
+      "intro": "Chia seeds are incredibly nutrient-dense, particularly in antioxidants, omega-3s and fibre. This breakfast or dessert is a doddle to put together and will keep you fuller for longer thanks to its low energy density and high fibre content (one 266 g serving provides more than a third of the daily recommended fibre intake).\n\nYou can personalise the topping to include any fruits, seeds or nuts, and this meal will still be high in fibre. Vegans can replace honey with an equivalent amount of maple syrup.",
+      "ingredients": [
+        {
+          "name": "Chia seeds",
+          "amount": "100 g"
+        },
+        {
+          "name": "Almond milk (unsweetened)",
+          "amount": "800 ml"
+        },
+        {
+          "name": "Fresh raspberries",
+          "amount": "80 g"
+        },
+        {
+          "name": "Honey",
+          "amount": "40 g"
+        },
+        {
+          "name": "Desiccated coconut",
+          "amount": "20 g"
+        }
+      ],
+      "method": [
+        "Mix the chia seeds, almond milk, honey and desiccated coconut in a large bowl.",
+        "Let it rest for 15 minutes, then stir again. Cover the bowl and chill in the fridge for at least 3 hours.",
+        "To serve, stir well, and put a quarter of this mixture into a glass. Then top with a quarter of the fruit (20 g). Repeat for each additional serving."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "202",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "12.8",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "3.7",
+          "rni": "12% / 15%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "0.7",
+          "rni": "2% / 2%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "5.4",
+          "rni": "30% / 39%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "10.6",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "10.2",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "7.5",
+          "rni": "14% / 17%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "10.7",
+          "rni": "36% / 36%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.2",
+          "rni": "4% / 4%"
+        }
+      ]
+    },
+    {
+      "id": "pea-mint-soup",
+      "title": "Pea and mint soup",
+      "meal": "Lunches",
+      "tags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/pea-mint-soup.jpg",
+      "servingsText": "3 servings",
+      "servingG": 303,
+      "perServing": {
+        "kcal": 176,
+        "proteinG": 7.0,
+        "fibreG": 8.0
+      },
+      "metrics": {
+        "density": 0.58,
+        "proteinPct": 16,
+        "fibrePer100g": 2.64,
+        "fibrePer100kcal": 4.55
+      },
+      "intro": "The Asian twist we have given this soup makes it taste indulgent; however, with an energy density of around 0.6 calories per gram and over a quarter of the recommended daily fibre intake per serving, it’s a starter or lunch that will keep you fuller for longer. Obviously, it also tastes great!\n\nReduce or remove the chilli if you prefer less heat.",
+      "ingredients": [
+        {
+          "name": "Frozen peas",
+          "amount": "300 g"
+        },
+        {
+          "name": "New potatoes",
+          "amount": "150 g"
+        },
+        {
+          "name": "Onions",
+          "amount": "175 g"
+        },
+        {
+          "name": "Water",
+          "amount": "500 ml"
+        },
+        {
+          "name": "Coconut oil",
+          "amount": "15 ml"
+        },
+        {
+          "name": "Red chilli",
+          "amount": "5 g"
+        },
+        {
+          "name": "Desiccated coconut",
+          "amount": "5 g"
+        },
+        {
+          "name": "Mint (fresh)",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "amount": "0.5 tsp"
+        }
+      ],
+      "method": [
+        "Boil the potatoes in 500 ml of lightly salted water in a large saucepan for about 10 minutes, then add the frozen peas. Simmer for a further 5 to 10 minutes.",
+        "Slice the onions and chilli and fry them in coconut oil in a small frying pan over medium heat for about 5 minutes.",
+        "Chop the mint and add it to the saucepan with the desiccated coconut, onions, chilli, salt and pepper. Stir well, then use a handheld blender to purée. Taste and add more seasoning if needed.",
+        "Continue simmering to reduce, or add more water if needed, until the soup reaches your preferred consistency."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "176",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "6.5",
+          "rni": "7% / 8%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "5.0",
+          "rni": "16% / 21%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "0.4",
+          "rni": "1% / 1%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.5",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "23.3",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "10.0",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "7.0",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "8.0",
+          "rni": "27% / 27%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.0",
+          "rni": "17% / 17%"
+        }
+      ]
+    },
+    {
+      "id": "cheesy-veg",
+      "title": "Cheesy veg",
+      "meal": "Dinners",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/cheesy-veg.jpg",
+      "servingsText": "3 servings",
+      "servingG": 350,
+      "perServing": {
+        "kcal": 317,
+        "proteinG": 22.2,
+        "fibreG": 5.8
+      },
+      "metrics": {
+        "density": 0.9,
+        "proteinPct": 28,
+        "fibrePer100g": 1.66,
+        "fibrePer100kcal": 1.83
+      },
+      "intro": "This variation on cauliflower cheese is low in energy density and high in protein and can be eaten as a main meal or a side dish.\n\nBoth cauliflower and broccoli are cruciferous vegetables rich in prebiotics that may further reduce hunger, but you can substitute or add different boiled vegetables for variety. Vegetarians can use a vegetarian cheddar.",
+      "ingredients": [
+        {
+          "name": "Cauliflower",
+          "amount": "450 g"
+        },
+        {
+          "name": "Broccoli",
+          "amount": "150 g"
+        },
+        {
+          "name": "Mushrooms",
+          "amount": "100 g"
+        },
+        {
+          "name": "Crème fraîche (half-fat)",
+          "amount": "100 g"
+        },
+        {
+          "name": "Cheddar cheese (half-fat)",
+          "amount": "100 g"
+        },
+        {
+          "name": "Milk (semi-skimmed)",
+          "amount": "250 ml"
+        },
+        {
+          "name": "Wholemeal flour",
+          "amount": "20 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Mustard",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Break the cauliflower and broccoli into small florets and boil them in slightly salted water for 5 minutes.",
+        "Pour the oil into a small baking tin, add the chopped garlic, mushrooms and partially cooked vegetables, mix well and cook for 10 minutes in a preheated oven at 180 °C.",
+        "Heat the milk in a saucepan and slowly whisk in the flour, stirring continuously to prevent lumps. Add the crème fraîche and a teaspoon of mustard, then gradually mix in the grated cheddar.",
+        "When the sauce begins to thicken, remove it from the heat and pour it over the vegetables, covering them evenly.",
+        "Return the cheesy vegetables to the oven for 15 minutes more, until the sauce top begins to brown. Allow to cool before serving."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "317",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "17.6",
+          "rni": "18% / 23%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "8.5",
+          "rni": "27% / 35%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "6.5",
+          "rni": "18% / 22%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.2",
+          "rni": "6% / 9%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "19.1",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "10.7",
+          "rni": "10% / 12%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "22.2",
+          "rni": "40% / 50%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "5.8",
+          "rni": "19% / 19%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.0",
+          "rni": "17% / 17%"
+        }
+      ]
+    },
+    {
+      "id": "spicy-beans-chorizo-toast",
+      "title": "Spicy beans and chorizo on toast",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/spicy-beans-chorizo-toast.jpg",
+      "servingsText": "3 servings",
+      "servingG": 290,
+      "perServing": {
+        "kcal": 359,
+        "proteinG": 19.3,
+        "fibreG": 13.4
+      },
+      "metrics": {
+        "density": 1.23,
+        "proteinPct": 22,
+        "fibrePer100g": 4.62,
+        "fibrePer100kcal": 3.73
+      },
+      "intro": "Beans are your friend when you are trying to lose weight. Low in energy density and relatively high in both protein and fibre, they are also a rich source of prebiotics, all of which may help reduce hunger.\n\nA little low-fat oil spray has been used, as the chorizo will fry in its own fat. Also, to keep the energy density relatively low, there is no butter on the toast, but that’s OK; it really doesn’t need it! For less spice, remove the chilli; the paprika and chorizo still add a smoky flavour. If time is tight, you can substitute a regular can of baked beans for the cannellini beans and tomatoes.",
+      "ingredients": [
+        {
+          "name": "Tomatoes (tinned)",
+          "amount": "400 g"
+        },
+        {
+          "name": "Cannellini beans (tinned, drained)",
+          "amount": "240 g"
+        },
+        {
+          "name": "Wholemeal bread",
+          "amount": "240 g"
+        },
+        {
+          "name": "Onion",
+          "amount": "75 g"
+        },
+        {
+          "name": "Chorizo",
+          "amount": "50 g"
+        },
+        {
+          "name": "Red chilli",
+          "amount": "5 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Paprika",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Oregano (dried)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Finely chop the onion, garlic and chilli; remove the chorizo from its covering and slice it thinly.",
+        "Spray a large saucepan with about 10 squirts of light oil, then fry these ingredients over moderate heat for about 5 minutes.",
+        "Add the chopped tomatoes, a drained 400 g tin of cannellini beans, the paprika, oregano and a sprinkle of salt and black pepper. Cook over medium heat for 20 minutes, stirring regularly, until the sauce reduces and no longer sticks.",
+        "Toast the bread (80 g per portion) and pour over the spicy beans."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "359",
+          "rni": "14% / 18%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "8.7",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "2.6",
+          "rni": "8% / 11%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "3.2",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.8",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "54.3",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "9.7",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "19.3",
+          "rni": "35% / 43%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "13.4",
+          "rni": "45% / 45%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.6",
+          "rni": "27% / 27%"
+        }
+      ]
+    },
+    {
+      "id": "creamy-mushroom-fusilli",
+      "title": "Creamy mushroom fusilli",
+      "meal": "Dinners",
+      "tags": [
+        "Vegetarian"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/creamy-mushroom-fusilli.jpg",
+      "servingsText": "3 servings",
+      "servingG": 277,
+      "perServing": {
+        "kcal": 263,
+        "proteinG": 11.4,
+        "fibreG": 8.1
+      },
+      "metrics": {
+        "density": 0.95,
+        "proteinPct": 17,
+        "fibrePer100g": 2.92,
+        "fibrePer100kcal": 3.08
+      },
+      "intro": "It’s quick, easy and cheap to make, but also tasty, low in energy density and high in fibre. What more could you ask for?\n\nWith less than 1 calorie per gram, a large portion of this satisfying dish has fewer calories than a 100 g doughnut!\n\nVegans can substitute a non-dairy alternative for the Greek yoghurt, cheese and butter.",
+      "ingredients": [
+        {
+          "name": "Mushrooms",
+          "amount": "300 g"
+        },
+        {
+          "name": "Wholewheat fusilli (raw)",
+          "amount": "150 g"
+        },
+        {
+          "name": "Greek yoghurt (low-fat)",
+          "amount": "100 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "150 g"
+        },
+        {
+          "name": "Parsley (fresh)",
+          "amount": "15 g"
+        },
+        {
+          "name": "Vegetarian cheddar",
+          "amount": "15 g"
+        },
+        {
+          "name": "Butter",
+          "amount": "10 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "3"
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Simmer the fusilli in a pan of salted water according to the cooking instructions, usually about 12 minutes.",
+        "Slice the mushrooms and finely chop the garlic and onion. Fry these ingredients in the butter in a large saucepan for 10 minutes.",
+        "Remove the pan from the heat and let the ingredients cool slightly before stirring in the Greek yoghurt (this should prevent the yoghurt from separating). Finally, add the chopped parsley and season with salt and pepper.",
+        "Drain and rinse the cooked pasta and transfer it to a large bowl.",
+        "Pour the sauce over the pasta and mix well. With 3 portions, top each portion with 5 g of cheese, then serve."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "263",
+          "rni": "11% / 13%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "6.8",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "3.1",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "1.3",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.9",
+          "rni": "5% / 6%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "41.7",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "7.9",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "11.4",
+          "rni": "21% / 25%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "8.1",
+          "rni": "27% / 27%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.3",
+          "rni": "5% / 5%"
+        }
+      ]
+    },
+    {
+      "id": "sausage-bean-breakfast-burrito",
+      "title": "Sausage and bean breakfast burrito",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/sausage-bean-breakfast-burrito.jpg",
+      "servingsText": "2 burritos",
+      "servingG": 215,
+      "perServing": {
+        "kcal": 390,
+        "proteinG": 24.5,
+        "fibreG": 9.4
+      },
+      "metrics": {
+        "density": 1.81,
+        "proteinPct": 25,
+        "fibrePer100g": 4.37,
+        "fibrePer100kcal": 2.41
+      },
+      "intro": "This recipe qualifies as a HighSatiety meal by using wholemeal tortillas, low-fat sausages and a light spray of cooking oil to keep calories down. These burritos are very filling because of their high protein content, and one burrito also provides nearly a third of the recommended daily fibre intake.\n\nThey also make a good light lunch or snack. This recipe uses HighSatiety Diet spicy tomato salsa, but you can also use pre-purchased hot sauce or salsa to cut down on prep time.",
+      "ingredients": [
+        {
+          "name": "Sausages (low-fat)",
+          "amount": "100 g"
+        },
+        {
+          "name": "Black beans (tinned)",
+          "amount": "75 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "50 g"
+        },
+        {
+          "name": "Red pepper",
+          "amount": "25 g"
+        },
+        {
+          "name": "Cheddar cheese (half-fat)",
+          "amount": "15 g"
+        },
+        {
+          "name": "Eggs (medium)",
+          "amount": "2"
+        },
+        {
+          "name": "Wholemeal tortillas",
+          "amount": "2"
+        },
+        {
+          "name": "Spicy tomato salsa (see recipe)",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Coriander (dried)",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Water",
+          "amount": "0.5 tbsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "1 pinch"
+        }
+      ],
+      "method": [
+        "Chop up the onions, peppers and sausages.",
+        "Over medium heat, spray a saucepan with oil and add the onions, peppers and sausage.",
+        "Cook for around 5 minutes, then add the drained black beans, salsa, half a tablespoon of water and a pinch of salt. Cook for a further 5 minutes, stirring regularly.",
+        "Mix the two beaten eggs with the coriander and pour into another saucepan over medium heat. Stir until the egg begins to harden.",
+        "Cook the tortillas as per the cooking instructions, then add half the sausage and bean filling and the egg mixture to the centre of each tortilla.",
+        "Sprinkle the grated cheese over the filling mixture, then fold up the burrito. Makes two burritos."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "390",
+          "rni": "16% / 20%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "12.7",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "4.6",
+          "rni": "15% / 19%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "3.8",
+          "rni": "11% / 13%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.8",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "41.5",
+          "rni": "12% / 16%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "6.2",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "24.5",
+          "rni": "44% / 54%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "9.4",
+          "rni": "31% / 31%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.8",
+          "rni": "30% / 30%"
+        }
+      ]
+    },
+    {
+      "id": "falafel",
+      "title": "Falafel",
+      "meal": "Snacks",
+      "tags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/falafel.jpg",
+      "servingsText": "6 servings (2 falafel each)",
+      "servingG": 120,
+      "perServing": {
+        "kcal": 194,
+        "proteinG": 9.7,
+        "fibreG": 5.9
+      },
+      "metrics": {
+        "density": 1.62,
+        "proteinPct": 20,
+        "fibrePer100g": 4.92,
+        "fibrePer100kcal": 3.05
+      },
+      "intro": "This falafel recipe is a fibre powerhouse; two falafels provide nearly 10 g of protein. Tasty and easy to make, they’re a great snack. You can also add 2 falafels to a wholemeal pitta, garnish with lettuce, slices of tomato and red onion, and a splash of your favourite hot sauce to make a very high-fibre lunch or dinner.\n\nDried chickpeas are essential for this recipe; tinned chickpeas will not create the same result. A light oil spray can be substituted for the olive oil to lower energy density further.\n\nNutritional information is for two 60 g falafel discs.",
+      "ingredients": [
+        {
+          "name": "Chickpeas (dried)",
+          "amount": "225 g"
+        },
+        {
+          "name": "Shallots",
+          "amount": "85 g"
+        },
+        {
+          "name": "Chia seeds",
+          "amount": "20 g"
+        },
+        {
+          "name": "Wholemeal flour",
+          "amount": "15 g"
+        },
+        {
+          "name": "Parsley (fresh)",
+          "amount": "10 g"
+        },
+        {
+          "name": "Coriander (fresh)",
+          "amount": "10 g"
+        },
+        {
+          "name": "Water",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Cumin (ground)",
+          "amount": "3 tsp"
+        },
+        {
+          "name": "Baking powder",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "0.5 tsp"
+        }
+      ],
+      "method": [
+        "Put the chickpeas in a bowl of water and leave them to soak overnight.",
+        "Soak 20 g of chia seeds in 200 ml of water for 30 minutes.",
+        "Chop the shallots, garlic, parsley and coriander and place them in a food mixer with the drained chickpeas, chia seeds, cumin, baking powder, flour and salt. Blitz until this mixture is relatively smooth. Taste and add more seasoning if required. Create 12 equally sized discs from this mixture, then cool them in the refrigerator for 30 minutes.",
+        "Heat 1 tablespoon of olive oil in a frying pan and add six of the discs. Once they’ve browned on one side, flip them over to brown the other.",
+        "Remove them from the pan, then repeat this with another tablespoon of oil and the remaining 6 falafel. Makes twelve falafel."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "194",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "7.9",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.0",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "4.0",
+          "rni": "11% / 14%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "2.2",
+          "rni": "12% / 16%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "21.4",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "1.6",
+          "rni": "1% / 2%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "9.7",
+          "rni": "17% / 22%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "5.9",
+          "rni": "20% / 20%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.6",
+          "rni": "10% / 10%"
+        }
+      ]
+    },
+    {
+      "id": "breakfast-frittata",
+      "title": "Breakfast frittata",
+      "meal": "Breakfasts",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/breakfast-frittata.jpg",
+      "servingsText": "3 servings",
+      "servingG": 197,
+      "perServing": {
+        "kcal": 248,
+        "proteinG": 17.2,
+        "fibreG": 2.2
+      },
+      "metrics": {
+        "density": 1.25,
+        "proteinPct": 28,
+        "fibrePer100g": 1.12,
+        "fibrePer100kcal": 0.89
+      },
+      "intro": "Frittatas tick a lot of boxes. Not only do they work with a combination of many different vegetables, but they are also high in protein.\n\nThis spinach and feta version is also bursting with vitamins and minerals; however, you can also adapt this recipe with your preferred ingredients.",
+      "ingredients": [
+        {
+          "name": "Red onion",
+          "amount": "125 g"
+        },
+        {
+          "name": "Mushrooms",
+          "amount": "75 g"
+        },
+        {
+          "name": "Red pepper",
+          "amount": "75 g"
+        },
+        {
+          "name": "Spinach",
+          "amount": "50 g"
+        },
+        {
+          "name": "Feta cheese",
+          "amount": "50 g"
+        },
+        {
+          "name": "Eggs (large)",
+          "amount": "6"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Paprika",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "1 pinch"
+        }
+      ],
+      "method": [
+        "Heat the oil in a frying pan over medium heat, then add the sliced mushrooms, onions, red pepper, finely chopped garlic and a pinch of salt.",
+        "After 5 minutes, add the washed spinach and let it wilt, then transfer the pan contents to a small but deep ovenproof dish.",
+        "Crack six eggs into a bowl, add the flaked feta cheese and whisk. Pour the egg and cheese mixture over the fried vegetables, spreading it evenly. Then sprinkle over the paprika.",
+        "Cook at 180 °C for 30 to 35 minutes, until the frittata is thoroughly cooked through. You can serve this frittata hot or cold."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "248",
+          "rni": "10% / 14%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "17.6",
+          "rni": "18% / 23%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "5.6",
+          "rni": "18% / 23%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "7.6",
+          "rni": "21% / 26%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "2.2",
+          "rni": "12% / 16%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "5.4",
+          "rni": "2% / 2%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "4.1",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "17.2",
+          "rni": "31% / 38%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "2.2",
+          "rni": "7% / 7%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.0",
+          "rni": "17% / 17%"
+        }
+      ]
+    },
+    {
+      "id": "pesky-oven-baked-scotch-eggs",
+      "title": "Pesky oven-baked Scotch eggs",
+      "meal": "Snacks",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/pesky-oven-baked-scotch-eggs.jpg",
+      "servingsText": "4 Scotch eggs",
+      "servingG": 178,
+      "perServing": {
+        "kcal": 237,
+        "proteinG": 23.2,
+        "fibreG": 2.9
+      },
+      "metrics": {
+        "density": 1.33,
+        "proteinPct": 39,
+        "fibrePer100g": 1.63,
+        "fibrePer100kcal": 1.22
+      },
+      "intro": "This is a pescatarian take on the humble Scotch egg, substituting tuna and sweet potato for traditional sausage meat. High in protein, these are very filling as a snack and can also be added to a salad.\n\nYou can also use store-bought breadcrumbs instead of making your own to cut down on prep time.",
+      "ingredients": [
+        {
+          "name": "Sweet potatoes",
+          "amount": "250 g"
+        },
+        {
+          "name": "Tuna (in water, drained)",
+          "amount": "200 g"
+        },
+        {
+          "name": "Eggs (medium)",
+          "amount": "5"
+        },
+        {
+          "name": "Wholemeal bread",
+          "amount": "2 slices"
+        },
+        {
+          "name": "Mustard",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Parsley (dried)",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        },
+        {
+          "name": "Black pepper",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Blitz the bread in a blender, then transfer the breadcrumbs to a greaseproof paper-lined baking tray. Cook at 150 °C for 15 minutes, shaking the tray to turn the crumbs over after 10 minutes.",
+        "Boil the peeled, chopped potato for 15 minutes, until soft. Boil the eggs for 6 minutes, then put them aside in cold water.",
+        "Mash the potato in a bowl, then add the drained tinned tuna, mustard, parsley, lemon juice and a pinch of salt and pepper. Use a fork to mix until almost smooth, then shape into four equal balls.",
+        "Flatten the balls on a board and place a peeled egg in the centre of each. Gently wrap the flattened mixture around each egg, ensuring it is evenly covered.",
+        "Roll the balls in a saucer of beaten egg, then in the breadcrumbs, ensuring each ball is well coated. Press the breadcrumbs in to keep them attached during cooking.",
+        "Bake for 25 to 30 minutes at 180 °C, turning over after 15 minutes, until golden brown. Remove from the oven, let cool, then refrigerate for 1 hour. Makes four Scotch eggs."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "237",
+          "rni": "9% / 12%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "7.2",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.9",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "2.6",
+          "rni": "7% / 9%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.4",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "21.2",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "4.3",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "23.2",
+          "rni": "42% / 52%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "2.9",
+          "rni": "10% / 10%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "1.2",
+          "rni": "20% / 20%"
+        }
+      ]
+    },
+    {
+      "id": "apple-cinnamon-bircher",
+      "title": "Apple and cinnamon bircher",
+      "meal": "Breakfasts",
+      "tags": [
+        "Vegetarian"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/apple-cinnamon-bircher.jpg",
+      "servingsText": "2 servings",
+      "servingG": 270,
+      "perServing": {
+        "kcal": 252,
+        "proteinG": 9.7,
+        "fibreG": 3.5
+      },
+      "metrics": {
+        "density": 0.93,
+        "proteinPct": 16,
+        "fibrePer100g": 1.29,
+        "fibrePer100kcal": 1.39
+      },
+      "intro": "Bircher muesli is the original overnight oats recipe created by a Swiss physician over a hundred years ago as a supposed tonic for good health. To this day, it remains a popular breakfast choice in Switzerland and Germany.\n\nIt is versatile and can be made with a wide range of fresh and dried fruits or nuts. This apple-and-cinnamon version is low in energy density and works well for breakfast or as a filling snack.\n\nVegans can replace milk and yoghurt with non-dairy alternatives.",
+      "ingredients": [
+        {
+          "name": "Milk (semi-skimmed)",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Apple segments",
+          "amount": "150 g"
+        },
+        {
+          "name": "Greek yoghurt (low-fat)",
+          "amount": "75 g"
+        },
+        {
+          "name": "Oats",
+          "amount": "60 g"
+        },
+        {
+          "name": "Raisins",
+          "amount": "20 g"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Cinnamon (ground)",
+          "amount": "1 pinch"
+        }
+      ],
+      "method": [
+        "Cut up the apple, remove the core and blitz in a blender for 10 seconds.",
+        "Transfer the apple into a bowl and add the lemon juice, milk, oats and raisins. Stir well, then cover and refrigerate overnight.",
+        "In the morning, add the yoghurt and a pinch of cinnamon. Although the muesli is already naturally sweet, you can drizzle up to a teaspoon of maple syrup or honey for extra sweetness, or add extra fruit. Adding more cinnamon will increase the aromatic flavour."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "252",
+          "rni": "10% / 13%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "5.5",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.6",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "1.4",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.1",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "43.9",
+          "rni": "13% / 16%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "22.8",
+          "rni": "20% / 25%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "9.7",
+          "rni": "17% / 22%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "3.5",
+          "rni": "12% / 12%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.1",
+          "rni": "2% / 2%"
+        }
+      ]
+    },
+    {
+      "id": "spicy-mexican-bean-soup",
+      "title": "Spicy Mexican bean soup",
+      "meal": "Lunches",
+      "tags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/spicy-mexican-bean-soup.jpg",
+      "servingsText": "4 servings",
+      "servingG": 300,
+      "perServing": {
+        "kcal": 158,
+        "proteinG": 6.2,
+        "fibreG": 7.3
+      },
+      "metrics": {
+        "density": 0.52,
+        "proteinPct": 16,
+        "fibrePer100g": 2.43,
+        "fibrePer100kcal": 4.62
+      },
+      "intro": "This hearty winter warmer packs a spicy kick and keeps you fuller for longer thanks to its low energy density and high fibre content. It tastes great, but if you prefer less spice, reduce the chilli.\n\nServe this soup with a slice of crusty wholemeal or sourdough bread, and it will still be high in fibre and low in energy density.",
+      "ingredients": [
+        {
+          "name": "Black beans (tinned, drained)",
+          "amount": "240 g"
+        },
+        {
+          "name": "Chopped tomatoes (tinned)",
+          "amount": "400 g"
+        },
+        {
+          "name": "Red pepper",
+          "amount": "150 g"
+        },
+        {
+          "name": "Sweet potato",
+          "amount": "125 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "150 g"
+        },
+        {
+          "name": "Water",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "10 ml"
+        },
+        {
+          "name": "Red chilli",
+          "amount": "10 g"
+        },
+        {
+          "name": "Coriander (dried)",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Cumin (ground)",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Paprika",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Chilli powder",
+          "amount": "0.5 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Peel and slice the sweet potatoes, then boil them in 500 ml of slightly salted water for around 15 minutes in a medium saucepan.",
+        "Slice the onions, peppers and chilli, then fry them in olive oil in a large saucepan over medium heat for about 5 minutes. Add the tomatoes, drained sweet potatoes, drained beans, 200 ml water, and the herbs and spices. Season with a pinch of salt, stir well, and cook for 5 more minutes.",
+        "Use a handheld blender to partially purée the mixture, then taste and add more seasoning if needed. Continue simmering to reduce, or add more water if necessary, until the soup reaches your preferred consistency."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "158",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "3.1",
+          "rni": "3% / 4%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "0.5",
+          "rni": "2% / 2%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "1.8",
+          "rni": "5% / 6%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.4",
+          "rni": "2% / 3%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "25.4",
+          "rni": "8% / 10%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "10.0",
+          "rni": "9% / 11%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "6.2",
+          "rni": "11% / 14%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "7.3",
+          "rni": "24% / 24%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.8",
+          "rni": "13% / 13%"
+        }
+      ]
+    },
+    {
+      "id": "thai-beef-green-bean-salad",
+      "title": "Thai beef and green bean salad",
+      "meal": "Lunches",
+      "tags": [],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/thai-beef-green-bean-salad.jpg",
+      "servingsText": "2 servings",
+      "servingG": 243,
+      "perServing": {
+        "kcal": 212,
+        "proteinG": 25.8,
+        "fibreG": 3.7
+      },
+      "metrics": {
+        "density": 0.87,
+        "proteinPct": 49,
+        "fibrePer100g": 1.52,
+        "fibrePer100kcal": 1.75
+      },
+      "intro": "If you thought Thai dishes were complicated to put together, or that the ingredients would be expensive or hard to find, this recipe proves otherwise.\n\nThis delicious salad is high in protein and low in energy density, with just over 200 calories per portion. Ideally, use ribeye or tenderloin steak; however, if you’re on a budget, you can also use lean diced beef.\n\nOnce you see how easy it is to make, you’ll make it all the time!",
+      "ingredients": [
+        {
+          "name": "Lean beef steak",
+          "amount": "200 g"
+        },
+        {
+          "name": "Green beans",
+          "amount": "100 g"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "amount": "100 g"
+        },
+        {
+          "name": "Red onion",
+          "amount": "60 g"
+        },
+        {
+          "name": "Coriander (fresh)",
+          "amount": "10 g"
+        },
+        {
+          "name": "Mint (fresh)",
+          "amount": "10 g"
+        },
+        {
+          "name": "Red chilli",
+          "amount": "5 g"
+        },
+        {
+          "name": "Garlic cloves",
+          "amount": "2"
+        },
+        {
+          "name": "Lime juice",
+          "amount": "2 tbsp"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": "1.5 tbsp"
+        },
+        {
+          "name": "Soy sauce",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Sugar",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Light oil spray",
+          "amount": "10 sprays"
+        },
+        {
+          "name": "Salt",
+          "amount": ""
+        }
+      ],
+      "method": [
+        "Marinate the steak for about 15 minutes in 1 tablespoon soy sauce and a pinch of salt.",
+        "Grate the chilli and garlic into a small bowl, then mix in the lime juice, fish sauce and sugar. Taste and add more sugar or salt if needed.",
+        "Lightly oil a piece of foil, place the steak on it, and grill both sides over high heat until done to your liking.",
+        "Chop the onion, coriander and mint; quarter the tomatoes; then add all ingredients to a large bowl.",
+        "Blanch the green beans in a pan of boiling, salted water for about 2 minutes.",
+        "Thinly slice the cooked beef and add it to the bowl with the beans, then pour the spicy Thai sauce over everything. Mix well and serve."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "212",
+          "rni": "8% / 11%"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "5.3",
+          "rni": "5% / 7%"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "1.8",
+          "rni": "6% / 8%"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "2.1",
+          "rni": "6% / 7%"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "0.7",
+          "rni": "4% / 5%"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "15.9",
+          "rni": "5% / 6%"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "13.7",
+          "rni": "12% / 15%"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "25.8",
+          "rni": "46% / 57%"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "3.7",
+          "rni": "12% / 12%"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "3.8",
+          "rni": "63% / 63%"
+        }
+      ]
+    },
+    {
+      "id": "spicy-tomato-salsa",
+      "title": "Spicy tomato salsa",
+      "meal": "Snacks",
+      "tags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "photo": "https://highsatietydiet.github.io/hsd-library/photos/spicy-tomato-salsa.jpg",
+      "servingsText": "Makes about 255 g",
+      "servingG": 255,
+      "perServing": {
+        "kcal": 193,
+        "proteinG": 4.0,
+        "fibreG": 3.9
+      },
+      "metrics": {
+        "density": 0.75,
+        "proteinPct": 8,
+        "fibrePer100g": 1.53,
+        "fibrePer100kcal": 2.02
+      },
+      "intro": "This tasty dip has a low energy density and contains no added sugar. In addition to its low energy density, the capsicum in the chilli may help reduce your hunger. It pairs well with raw dipping vegetables such as carrots and celery, and if you finely chop and mix the ingredients instead of blending, you can serve this salsa on toasted wholemeal or sourdough bread as bruschetta.",
+      "ingredients": [
+        {
+          "name": "Cherry tomatoes",
+          "amount": "200 g"
+        },
+        {
+          "name": "Spring onions",
+          "amount": "10 g"
+        },
+        {
+          "name": "Red chilli",
+          "amount": "5 g"
+        },
+        {
+          "name": "Garlic clove",
+          "amount": "1"
+        },
+        {
+          "name": "Olive oil",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Tomato purée",
+          "amount": "1 tbsp"
+        },
+        {
+          "name": "Coriander",
+          "amount": "2 tsp"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": "1 tsp"
+        },
+        {
+          "name": "Salt",
+          "amount": "1 pinch"
+        }
+      ],
+      "method": [
+        "De-seed the tomatoes, chop the chilli, spring onion and garlic, then blend everything for 30 seconds. Adjust the chilli quantity to reduce or increase the heat. Makes around 255 g."
+      ],
+      "analysis": [
+        {
+          "label": "Calories (kcal)",
+          "value": "193"
+        },
+        {
+          "label": "Total fat (g)",
+          "value": "15.0"
+        },
+        {
+          "label": "Saturated fat (g)",
+          "value": "2.2"
+        },
+        {
+          "label": "Monounsaturated fat (g)",
+          "value": "10.3"
+        },
+        {
+          "label": "Polyunsaturated fat (g)",
+          "value": "1.6"
+        },
+        {
+          "label": "Carbs (g)",
+          "value": "11.4"
+        },
+        {
+          "label": "Total sugars (g)",
+          "value": "10.0"
+        },
+        {
+          "label": "Protein (g)",
+          "value": "4.0"
+        },
+        {
+          "label": "Fibre, AOAC (g)",
+          "value": "3.9"
+        },
+        {
+          "label": "Salt (g)",
+          "value": "0.6"
+        }
+      ]
+    }
+  ]
+}
